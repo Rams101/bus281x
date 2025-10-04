@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeFlow - Clean Water for All</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      position: relative;
+      background: url('https://tinyurl.com/4dhfwtum') center center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 1rem;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    header h1, header p, header a {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+
+    .btn {
+      background: #0077b6;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      margin-top: 1.5rem;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background: #023e8a;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .impact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .impact div {
+      background: #f5f5f5;
+      padding: 2rem;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .impact div:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background: #111;
+      color: #eee;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer a {
+      color: #00b4d8;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (orientation: portrait) {
+      header {
+        background-position: center top;
+        height: 90vh;
+      }
+    }
+
+    @media (orientation: landscape) {
+      header {
+        background-position: center center;
+        height: 100vh;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      header p {
+        font-size: 1rem;
+        max-width: 90%;
+      }
+
+      section {
+        padding: 3rem 1rem;
+      }
+
+      .impact {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        width: 80%;
+        max-width: 300px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        height: 85vh;
+      }
+
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      header p {
+        font-size: 0.95rem;
+      }
+
+      section h2 {
+        font-size: 1.6rem;
+      }
+
+      .impact div {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <h1>HopeFlow</h1>
+    <p>Together, we can bring clean water to every community in need. Join us in transforming lives through access to safe water.</p>
+    <a href="#mission" class="btn">Learn More</a>
+  </header>
+
+  <section id="mission">
+    <h2>Our Mission</h2>
+    <p>At HopeFlow, we believe access to clean water is a fundamental human right. Every drop counts — and every donation helps us build sustainable water solutions around the world.</p>
+  </section>
+
+  <section id="impact">
+    <h2>Your Impact</h2>
+    <div class="impact">
+      <div>
+        <h3>2,000+</h3>
+        <p>Communities reached with clean water systems.</p>
+      </div>
+      <div>
+        <h3>500,000+</h3>
+        <p>Lives changed through safe, accessible water.</p>
+      </div>
+      <div>
+        <h3>15+</h3>
+        <p>Countries impacted by our global initiatives.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <h2>Join the Movement</h2>
+    <p>Your support powers change. Become part of the community creating lasting impact for generations to come.</p>
+    <a href="#top" class="btn">Back to Top</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HopeFlow. All rights reserved.</p>
+    <div>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+</body>
+</html>
